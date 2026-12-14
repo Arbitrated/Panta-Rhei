@@ -27,7 +27,7 @@
       whitelist:
         tags:
         - SubdermalImplant
-    allowDeimplantAll: true # DeltaV - use old implanter logic as we "require" paperwork first
+    allowDeimplantAll: false # DeltaV - use old implanter logic as we "require" paperwork first # Euphoria - reenabled?
     deimplantWhitelist:
     - SadTromboneImplant
     - LightImplant
